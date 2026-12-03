@@ -130,7 +130,3 @@ PcaService.drawScatter            1      332.543      332.543      332.543      
 ## Hata Yönetimi
 
 `--hata` parametresi ile çalıştırıldığında `computePca` metoduna içinde `NaN` bulunan bir matris ve geçersiz bileşen sayısı (`10`) gönderilir. `PcaAspect` bunu servise girmeden yakalayıp `IllegalArgumentException` fırlatır, `Main` içindeki `try/catch` ise programın çökmesini engeller.
-
-## Video Linki
-
-Proje anlatım videosu: [Video Linki](https://youtube.com/...)
