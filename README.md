@@ -4,9 +4,8 @@ Bu proje, Iris veri seti üzerinde Temel Bileşenler Analizi (PCA) uygulayarak 4
 
 ## Grup Üyeleri
 
-- Ad Soyad - Öğrenci No
-- Ad Soyad - Öğrenci No
-- Ad Soyad - Öğrenci No
+- Mehmet Ege Sarıgöl
+- Arda Daban
 
 ## Kullanılan Teknolojiler
 
